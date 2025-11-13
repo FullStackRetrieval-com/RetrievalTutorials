@@ -11,7 +11,7 @@ Below is a list of various retrieval techniques and resources grouped by which p
 * **Query Transformation -** Augment, structure, or enhance your input query
   * [**Multi-Query**](/query-transformation/multi-query) - Generate additional questions/queries based on your original query to return more holistic documents
 * **Index -** Adjust your data structures and associations
-  * [**Multi-Vector**](/indexing/multi-vector.md) - In addition to your the normal embeddings of your documents it is sometimes helpful to have multiple _alternative_ embeddings per document. These can include embeddings of a summary, hypothetical questions, or any other custom text
+  * [**Multi-Vector**](/indexing/multi-vector.md) - In addition to the normal embeddings of your documents it is sometimes helpful to have multiple _alternative_ embeddings per document. These can include embeddings of a summary, hypothetical questions, or any other custom text
   * [**Parent Document Retriever**](/indexing/parent-document-retriever.md) - A version of multi-vector where large chunks are further split up into smaller (child) chunks
 * **Retrieval Methods -** The method in which you pull documents out of your knowledge base
   * [**Top-K Similarity Search**](/retrieval-methods/top-k-search.md) - Select the top K similar documents that match your query from your vectorestore. This is the 'Hello World' example of retrieval.
